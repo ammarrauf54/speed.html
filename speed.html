@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Speed Calculator</title>
+</head>
+<body>
+
+  <h2>Speed Calculator</h2>
+
+  <label>Enter Distance (km): </label>
+  <input type="number" id="distance"><br><br>
+
+  <label>Enter Time (hours): </label>
+  <input type="number" id="time"><br><br>
+
+  <button onclick="calculateSpeed()">Calculate Speed</button>
+
+  <p id="result"></p>
+
+  <script>
+    function calculateSpeed() {
+      var distance = document.getElementById("distance").value;
+      var time = document.getElementById("time").value;
+
+      if (distance && time > 0) {
+        var speed = distance / time;
+        document.getElementById("result").innerHTML = "Speed: " + speed + " km/h";
+      } else {
+        alert("Please enter valid distance and time!");
+      }
+    }
+  </script>
+
+</body>
+</html>
